@@ -1,0 +1,103 @@
+{
+ "codigo": "8258",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Gestión de grandes volúmenes de datos",
+  "en": "Big data management",
+  "pt": "Gestão de grandes volumes de dados"
+ },
+ "title": {
+  "es": "umh8258 · Gestión de grandes volúmenes de datos",
+  "en": "umh8258 · Big data management",
+  "pt": "umh8258 · Gestão de grandes volumes de dados"
+ },
+ "eyebrow": {
+  "es": "UMH 8258 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8258 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8258 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Muchos datos, <em>pocas sorpresas</em>",
+  "en": "Lots of data, <em>few surprises</em>",
+  "pt": "Muitos dados, <em>poucas surpresas</em>"
+ },
+ "lede": {
+  "es": "Ocho laboratorios de bases de datos: cruza dos transacciones, compara filas y columnas, gira un cubo de ventas, apaga réplicas, reparte claves entre nodos, anida o separa documentos, caza un cambio en un flujo y une dos fuentes abiertas que no encajan. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Eight database labs: interleave two transactions, compare rows and columns, turn a sales cube, switch off replicas, share keys among nodes, embed or separate documents, catch a change in a stream and join two open sources that do not match. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Oito laboratórios de bases de dados: cruze duas transações, compare linhas e colunas, gire um cubo de vendas, apague réplicas, reparta chaves entre nós, aninhe ou separe documentos, apanhe uma mudança num fluxo e una duas fontes abertas que não encaixam. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Ocho laboratorios interactivos de apoyo a Gestión de grandes volúmenes de datos (UMH 8258): bases transaccionales, entorno decisional, NoSQL, flujos de datos y datos abiertos.",
+  "en": "Eight interactive labs supporting Big data management (UMH 8258): transactional databases, the decisional environment, NoSQL, data streams and open data.",
+  "pt": "Oito laboratórios interativos de apoio a Gestão de grandes volumes de dados (UMH 8258): bases transacionais, ambiente decisional, NoSQL, fluxos de dados e dados abertos."
+ },
+ "modelo": {
+  "es": "Los sistemas son modelos simplificados y todos los datos son inventados, también los municipios y sus códigos.",
+  "en": "The systems are simplified models and all data are invented, including the towns and their codes.",
+  "pt": "Os sistemas são modelos simplificados e todos os dados são inventados, também os municípios e os seus códigos."
+ },
+ "tutor": "Pregunta qué consultas se harán y qué pasa si algo falla a la mitad antes de hablar de productos concretos.",
+ "desc": {
+  "es": "Transacciones, almacenes, NoSQL, réplicas, flujos y datos abiertos.",
+  "en": "Transactions, warehouses, NoSQL, replicas, streams and open data.",
+  "pt": "Transações, armazéns, NoSQL, réplicas, fluxos e dados abertos."
+ },
+ "icono": "archive",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Roberto",
+   "apellidos": "Dale Valdivia",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-7262-474X"
+  },
+  {
+   "nombre": "Martín",
+   "apellidos": "González Espinosa",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5857-9540"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Reconocer los entornos transaccionales y decisionales (OLTP vs OLAP).",
+   "Conocer el funcionamiento y utilidad de un almacén de datos.",
+   "Diferenciar entre transacciones ACID y BASE.",
+   "Conocer el paradigma NoSQL y saber implantar soluciones NoSQL",
+   "Conocer los conceptos relacionados con los cambios de concepto en flujos de datos.",
+   "Identificar fuentes de data stream provenientes de internet de las cosas y de la web.",
+   "Saber localizar fuentes Open Data",
+   "Identificar las fuentes Open Data atendiendo a su tipo de acceso y formas de descarga.",
+   "Diseñar procedimientos para integrar fuentes Open Data en problemas de diferentes ámbitos."
+  ],
+  "ra_en": [
+   "Recognize transactional and decisional environments (OLTP vs OLAP).",
+   "Know the operation and usefulness of a data warehouse.",
+   "Differentiate between ACID and BASE transactions.",
+   "To Know the NoSQL paradigm and know how to implement NoSQL solutions",
+   "To Know the concepts related to concept changes in data flows.",
+   "Identify data stream sources from the internet of things and the web.",
+   "to locate Open Data sources",
+   "To Identify Open Data sources according to their type of access and download methods.",
+   "To Design procedures to integrate Open Data sources in problems from different areas."
+  ],
+  "ud_es": [
+   "BASES DE DATOS TRANSACCIONALES",
+   "EL ENTORNO DECISIONAL",
+   "EL PARADIGMA NOSQL",
+   "Flujo de datos y datos abiertos"
+  ],
+  "ud_en": [
+   "TRANSACTIONAL DATABASES",
+   "THE DECISIONAL ENVIRONMENT",
+   "THE NOSQL PARADIGM",
+   "Data stream and open data"
+  ],
+  "val": "29/06/2026"
+ }
+}
